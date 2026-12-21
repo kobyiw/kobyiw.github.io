@@ -1,0 +1,560 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Koby Iwegbu · Finance Portfolio</title>
+<meta name="description" content="Koby Iwegbu, finance student at Schulich School of Business. Capital markets, equity research, investment analysis." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css?v=27" />
+</head>
+<body>
+
+<!-- ──────────────── BACKGROUND LAYERS ──────────────── -->
+<canvas id="bgChart" class="bg-chart" aria-hidden="true"></canvas>
+<div class="orbs" aria-hidden="true"><i class="orb orb--1"></i><i class="orb orb--2"></i><i class="orb orb--3"></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+
+<!-- ──────────────── NAV ──────────────── -->
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top">
+    <span class="nav__mark">KI</span>
+    <span class="nav__name">Koby Iwegbu</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav__cta" href="#contact">Get in touch</a>
+  <button class="nav__menu" id="navMenu" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ──────────────── HERO ──────────────── -->
+<section class="hero" id="top">
+  <div class="hero__grid">
+    <div class="hero__copy">
+      <div class="hero__eyebrow">
+        <span class="dot"></span> Toronto · Schulich BBA · Finance
+      </div>
+      <h1 class="hero__title">
+        Finance student focused on <em>valuation</em>, <em>deals</em> and <em>investment research.</em>
+      </h1>
+      <p class="hero__lede">
+        BBA, Finance at Schulich School of Business, expected May 2029. Experience across
+        <strong>real estate private equity, equity research and M&amp;A analysis.</strong>
+      </p>
+      <div class="hero__ctas">
+        <a class="btn btn--gold" href="#projects">View work</a>
+        <a class="btn btn--ghost" href="assets/docs/Koby_Iwegbu_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+      <dl class="hero__stats">
+        <div><dt>$14,000+</dt><dd>Scholarship awarded</dd></div>
+        <div><dt>6</dt><dd>Research &amp; deal projects</dd></div>
+        <div><dt>DCF · LBO · M&amp;A</dt><dd>Modelling toolkit</dd></div>
+      </dl>
+    </div>
+    <div class="hero__portrait">
+      <div class="portrait-frame">
+        <img src="assets/img/portrait.webp" width="720" height="720" alt="Portrait of Koby Iwegbu" />
+      </div>
+    </div>
+  </div>
+  <a class="hero__scroll" href="#about" aria-label="Scroll">
+    <span>Scroll</span>
+    <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 4v14m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </a>
+</section>
+
+<!-- ──────────────── ABOUT ──────────────── -->
+<section class="section section--bone" id="about">
+  <div class="container container--wide">
+    <div class="section__head">
+      <span class="section__num">01</span>
+      <h2 class="section__title">About</h2>
+    </div>
+    <div class="about__grid">
+      <p class="about__lede">
+        My work has spanned <strong>real estate underwriting, equity research and M&amp;A analysis</strong>.
+        As an <strong>Investment Analyst</strong> at Notre-Dame Capital, I built DCF and comparable
+        company models for 12 equities and wrote research on 8 names for the investment team. At
+        Schulich I'm building the same skill set on the academic side: modelling, valuation, strategy
+        and data analytics.
+      </p>
+      <div class="about__index">
+        <div class="about__index-label">Focus areas</div>
+        <ol class="cap-index">
+          <li><span class="cap-index__num">01</span><span class="cap-index__name">Real Estate</span></li>
+          <li><span class="cap-index__num">02</span><span class="cap-index__name">Equity Research</span></li>
+          <li><span class="cap-index__num">03</span><span class="cap-index__name">Financial Modelling</span><span class="cap-index__note">DCF · LBO · Comps</span></li>
+          <li><span class="cap-index__num">04</span><span class="cap-index__name">Valuation</span></li>
+          <li><span class="cap-index__num">05</span><span class="cap-index__name">M&amp;A Analysis</span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────── PROJECTS ──────────────── -->
+<section class="section section--dark" id="projects">
+  <div class="container container--wide">
+    <div class="section__head section__head--light">
+      <span class="section__num">02</span>
+      <h2 class="section__title">Projects</h2>
+      <p class="section__sub">Independent deal and equity research, ranked strongest first. Click through every slide.</p>
+    </div>
+
+    <!-- PROJECT 1 — SUNOCO x PARKLAND -->
+    <article class="project" data-project="sunoco">
+      <header class="project__head">
+        <div class="project__lead">
+          <div class="project__meta">
+            <span class="project__tag">M&amp;A Deal Review · NYSE: SUN / TSX: PKI</span>
+            <span class="project__date">2026</span>
+          </div>
+          <h3 class="project__title">Sunoco &times; Parkland: Did Sunoco Pay the Right Price?</h3>
+          <p class="project__desc">
+            An 11 slide review of Sunoco's US$9.1 billion acquisition of Parkland, backed by a full merger model.
+            The deck tests the premium against the true unaffected price, benchmarks the offer against precedent
+            deals and trading comps, runs accretion and dilution with breakeven synergies, and closes with my own
+            bid: <strong>C$41.50, walk away above C$46.80.</strong>
+          </p>
+        </div>
+        <div class="project__chips">
+          <span>Sunoco SEC filings · Form 425</span>
+          <span>Parkland FY2024 financials &amp; MD&amp;A</span>
+          <span>Sunoco 2025 to 2026 results</span>
+          <span>Precedent deal releases</span>
+        </div>
+      </header>
+
+      <div class="deck" data-deck="sunoco">
+        <div class="deck__stage">
+          <div class="deck__viewport"></div>
+          <button class="deck__nav deck__nav--prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="deck__nav deck__nav--next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="deck__bar">
+          <div class="deck__counter"><span class="deck__current">1</span><span class="deck__sep">/</span><span class="deck__total">11</span></div>
+          <div class="deck__dots" role="tablist"></div>
+          <div class="deck__progress"><div class="deck__progress-bar"></div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 2 — DOLLARAMA LBO -->
+    <article class="project" data-project="dollarama">
+      <header class="project__head">
+        <div class="project__lead">
+          <div class="project__meta">
+            <span class="project__tag">LBO Case Study · TSX: DOL</span>
+            <span class="project__date">Nov 2026</span>
+          </div>
+          <h3 class="project__title">Dollarama LBO: A Great Business, Not a Great Buyout</h3>
+          <p class="project__desc">
+            A 6 slide case study backed by a simple Excel LBO: sources and uses, a five year cash flow forecast,
+            a debt schedule with a cash sweep, and IRR and MOIC sensitivity grids. At a 25% premium the deal costs
+            30.5x LTM EBITDA and returns <strong>an 8.1% IRR and 1.48x MOIC, far below a 20% target.</strong>
+            A sponsor could pay at most about C$179 a share, 20% under the Nov 27, 2026 price.
+            <a href="assets/docs/Dollarama_LBO_Model.pdf" target="_blank" rel="noopener">View the model (PDF of the Excel tabs)</a>.
+          </p>
+        </div>
+        <div class="project__chips">
+          <span>Dollarama FY2026 results</span>
+          <span>Q1 and Q2 FY2027 results</span>
+          <span>TSX price, Nov 27, 2026</span>
+        </div>
+      </header>
+
+      <div class="deck" data-deck="dollarama">
+        <div class="deck__stage">
+          <div class="deck__viewport"></div>
+          <button class="deck__nav deck__nav--prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="deck__nav deck__nav--next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="deck__bar">
+          <div class="deck__counter"><span class="deck__current">1</span><span class="deck__sep">/</span><span class="deck__total">6</span></div>
+          <div class="deck__dots" role="tablist"></div>
+          <div class="deck__progress"><div class="deck__progress-bar"></div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 3 — GILDAN LONG PITCH -->
+    <article class="project" data-project="gildan">
+      <header class="project__head">
+        <div class="project__lead">
+          <div class="project__meta">
+            <span class="project__tag">Long Pitch · TSX: GIL</span>
+            <span class="project__date">Nov 2026</span>
+          </div>
+          <h3 class="project__title">Gildan Activewear: Buy, C$60 Target</h3>
+          <p class="project__desc">
+            An 8 slide long pitch arguing the market has priced Gildan's 2026 reset as permanent when most of it is
+            one time. The case rests on Hanes synergies and debt paydown, valued three ways in a football field
+            with bull, base and bear scenarios, dated catalysts and a hard stop. <strong>Entry price C$51.07 on
+            Nov 26, 2026: target C$60, 17% upside, stop C$41.</strong>
+          </p>
+        </div>
+        <div class="project__chips">
+          <span>Gildan Q3 2026 release &amp; call</span>
+          <span>Gildan NCIB notice</span>
+          <span>Class action notices</span>
+          <span>Broker targets (as reported)</span>
+        </div>
+      </header>
+
+      <div class="deck" data-deck="gildan">
+        <div class="deck__stage">
+          <div class="deck__viewport"></div>
+          <button class="deck__nav deck__nav--prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="deck__nav deck__nav--next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="deck__bar">
+          <div class="deck__counter"><span class="deck__current">1</span><span class="deck__sep">/</span><span class="deck__total">8</span></div>
+          <div class="deck__dots" role="tablist"></div>
+          <div class="deck__progress"><div class="deck__progress-bar"></div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 4 — RBI DCF & COMPS -->
+    <article class="project" data-project="rbi">
+      <header class="project__head">
+        <div class="project__lead">
+          <div class="project__meta">
+            <span class="project__tag">DCF &amp; Comps · NYSE: QSR</span>
+            <span class="project__date">Nov 2026</span>
+          </div>
+          <h3 class="project__title">Restaurant Brands International: Buy, $84.69 Target</h3>
+          <p class="project__desc">
+            A 6 slide valuation of the owner of Tim Hortons, Burger King and Popeyes, backed by a simple Excel model:
+            a CAPM based WACC of 7.2%, a five year unlevered free cash flow DCF with a WACC and growth sensitivity grid,
+            and trading comps against McDonald's, Yum! Brands and Domino's. <strong>The DCF gives $85.65 and the peer
+            median gives $83.73, so I set a $84.69 target: 10.5% upside from $76.66, or 13.9% with the dividend.</strong>
+            <a href="assets/docs/RBI_DCF_Comps_Model.pdf" target="_blank" rel="noopener">View the model (PDF of the Excel tabs)</a>.
+          </p>
+        </div>
+        <div class="project__chips">
+          <span>RBI Q4 2025 and Q3 2026 results</span>
+          <span>Peers: MCD · YUM · DPZ</span>
+          <span>NYSE price, Nov 27, 2026</span>
+        </div>
+      </header>
+
+      <div class="deck" data-deck="rbi">
+        <div class="deck__stage">
+          <div class="deck__viewport"></div>
+          <button class="deck__nav deck__nav--prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="deck__nav deck__nav--next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="deck__bar">
+          <div class="deck__counter"><span class="deck__current">1</span><span class="deck__sep">/</span><span class="deck__total">6</span></div>
+          <div class="deck__dots" role="tablist"></div>
+          <div class="deck__progress"><div class="deck__progress-bar"></div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 5 — NIKE STOCK PITCH -->
+    <article class="project" data-project="nike">
+      <header class="project__head">
+        <div class="project__lead">
+          <div class="project__meta">
+            <span class="project__tag">Stock Pitch · NYSE: NKE</span>
+            <span class="project__date">2026</span>
+          </div>
+          <h3 class="project__title">NIKE, INC. Stock Pitch: Buy, Sell, or Pass?</h3>
+          <p class="project__desc">
+            A 10 slide equity pitch on Nike after its Q4 FY2026 print: the recommendation, the
+            company snapshot, the bull and bear cases, valuation work that strips the one time
+            tariff refund out of the P/E, and the specific triggers that would move it from
+            watchlist to buy.
+          </p>
+        </div>
+        <div class="project__chips">
+          <span>NIKE Q4 FY26 results</span>
+          <span>Company filings</span>
+        </div>
+      </header>
+
+      <div class="deck" data-deck="nike">
+        <div class="deck__stage">
+          <div class="deck__viewport"></div>
+          <button class="deck__nav deck__nav--prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="deck__nav deck__nav--next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="deck__bar">
+          <div class="deck__counter"><span class="deck__current">1</span><span class="deck__sep">/</span><span class="deck__total">10</span></div>
+          <div class="deck__dots" role="tablist"></div>
+          <div class="deck__progress"><div class="deck__progress-bar"></div></div>
+        </div>
+      </div>
+    </article>
+
+    <!-- PROJECT 6 — MINING -->
+    <article class="project" data-project="mining">
+      <header class="project__head">
+        <div class="project__lead">
+          <div class="project__meta">
+            <span class="project__tag">Equity Research · Materials</span>
+            <span class="project__date">2026</span>
+          </div>
+          <h3 class="project__title">Global Analysis of Mining Companies by Country and Mineral</h3>
+          <p class="project__desc">
+            A 15 slide screening brief mapping the world's mining universe across three axes:
+            country, mineral and company type (listed producer, SOE, developer, explorer). Built
+            for an investment committee read, the deck rejects single source league tables in favor
+            of a USGS, World Mining Data, PwC, S&amp;P and MINING.COM cross check.
+          </p>
+        </div>
+        <div class="project__chips">
+          <span>USGS MCS 2026</span>
+          <span>PwC Mine 2025</span>
+          <span>S&amp;P CES 2025</span>
+          <span>MINING.COM Top 50</span>
+        </div>
+      </header>
+
+      <div class="deck" data-deck="mining">
+        <div class="deck__stage">
+          <div class="deck__viewport"></div>
+          <button class="deck__nav deck__nav--prev" aria-label="Previous slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="deck__nav deck__nav--next" aria-label="Next slide">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <div class="deck__bar">
+          <div class="deck__counter"><span class="deck__current">1</span><span class="deck__sep">/</span><span class="deck__total">15</span></div>
+          <div class="deck__dots" role="tablist"></div>
+          <div class="deck__progress"><div class="deck__progress-bar"></div></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ──────────────── EXPERIENCE ──────────────── -->
+<section class="section section--bone" id="experience">
+  <div class="container container--wide">
+    <div class="section__head">
+      <span class="section__num">03</span>
+      <h2 class="section__title">Experience</h2>
+      <p class="section__sub">Analyst roles across real estate, equity research and corporate finance.</p>
+    </div>
+
+    <div class="timeline">
+      <article class="role">
+        <div class="role__when">
+          <span class="role__loc">May 2026 – Sep 2026 · Toronto, ON</span>
+        </div>
+        <div class="role__body">
+          <h3 class="role__title">Real Estate Private Equity Intern</h3>
+          <div class="role__company">Project Destined</div>
+          <ul class="role__points">
+            <li><strong>Built cash flow projections, property valuations and IRR analyses</strong> for 6 properties across 4 real estate asset classes, including an opportunity with a <em>projected 15.8% IRR</em>.</li>
+            <li><strong>Developed value add strategies</strong> and presented acquisition recommendations and investment theses to senior PE and capital markets executives.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="role">
+        <div class="role__when">
+          <span class="role__loc">Apr 2026 – Sep 2026 · Toronto, ON</span>
+        </div>
+        <div class="role__body">
+          <h3 class="role__title">Investment Analyst</h3>
+          <div class="role__company">Notre-Dame Capital Inc.</div>
+          <ul class="role__points">
+            <li><strong>Built DCF and comparable company models</strong> for <em>12 equities across 5 sectors</em>, supporting buy and sell recommendations presented to senior analysts.</li>
+            <li><strong>Wrote research reports and pitch decks</strong> on 8 names for the investment team.</li>
+            <li><strong>Tracked earnings releases and macroeconomic data</strong> across 15 portfolio positions to flag changes to investment theses.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="role">
+        <div class="role__when">
+          <span class="role__loc">Jan 2026 – Apr 2026 · Toronto, ON</span>
+        </div>
+        <div class="role__body">
+          <h3 class="role__title">Researcher, Technology</h3>
+          <div class="role__company">York Finance Club (YFC)</div>
+          <ul class="role__points">
+            <li><strong>Wrote an industry report on enterprise SaaS</strong> covering key value drivers, sector multiples and the valuation premium over on premises software.</li>
+            <li><strong>Pitched a Buy on Apple (NASDAQ: AAPL)</strong> to the club, supported by a DCF and trading comps valuation.</li>
+            <li><strong>Built an LBO on Perdoceo Education (NASDAQ: PRDO)</strong> showing a <em>22.3% IRR</em>.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="role">
+        <div class="role__when">
+          <span class="role__loc">Jul 2024 – Aug 2025 · Halifax, NS</span>
+        </div>
+        <div class="role__body">
+          <h3 class="role__title">Financial Analyst</h3>
+          <div class="role__company">Dr. Chinelo Medical Services</div>
+          <ul class="role__points">
+            <li><strong>Built Excel models</strong> tracking cash flow, margins and expense ratios for a newly opened medical practice, informing <em>pricing and spending decisions</em>.</li>
+            <li><strong>Ran monthly variance analysis</strong> and streamlined financial reporting.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="role role--club">
+        <div class="role__when">
+          <span class="role__loc">Mar 2026 – Present · Toronto, ON · Club</span>
+        </div>
+        <div class="role__body">
+          <h3 class="role__title">Director of Corporate Relations</h3>
+          <div class="role__company">Schulich Sales Association</div>
+          <ul class="role__points">
+            <li><strong>Helped secure ~$5K in combined sponsorship</strong> from RBC, Fidelity, L&rsquo;Or&eacute;al and Mars; <em>personally sourced RBC and L&rsquo;Or&eacute;al</em> through direct outreach.</li>
+            <li><strong>Partnered with L&rsquo;Or&eacute;al</strong> to host an event for Schulich students on campus.</li>
+            <li><strong>Manage relationships</strong> with existing sponsors and panelists, coordinating deliverables through event execution.</li>
+          </ul>
+          <figure class="role__photo">
+            <img src="assets/img/ssa-loreal.jpg" alt="Schulich students and the SSA team at the L'Or&eacute;al event hosted at Schulich" loading="lazy" />
+            <figcaption>L'Or&eacute;al &times; SSA event at Schulich</figcaption>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────── EDUCATION ──────────────── -->
+<section class="section section--bone section--no-top" id="education">
+  <div class="container container--wide">
+    <div class="section__head">
+      <span class="section__num">04</span>
+      <h2 class="section__title">Education</h2>
+    </div>
+    <div class="edu">
+      <div class="edu__card">
+        <div class="edu__crest">SSB</div>
+        <div class="edu__body">
+          <h3 class="edu__school">Schulich School of Business, York University</h3>
+          <p class="edu__degree">Bachelor of Business Administration (BBA), Finance · Expected May 2029</p>
+          <p class="edu__scholar"><span class="edu__chip">$14,000+ Scholarship Awarded</span></p>
+          <div class="edu__courses">
+            <span class="edu__course-label">Coursework</span>
+            <ul>
+              <li>Corporate Finance (FINE 2000)</li>
+              <li>Financial Accounting</li>
+              <li>Data Analytics</li>
+              <li>Advanced Strategic Management</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────── SKILLS ──────────────── -->
+<section class="section section--charcoal" id="skills">
+  <div class="container container--wide">
+    <div class="section__head section__head--light">
+      <span class="section__num">05</span>
+      <h2 class="section__title">Skills &amp; Interests</h2>
+    </div>
+    <div class="skills">
+      <div class="skills__col">
+        <h4>Technical</h4>
+        <ul>
+          <li>Financial modelling: DCF, LBO, trading comps, merger models</li>
+          <li>Excel</li>
+          <li>PowerPoint</li>
+        </ul>
+      </div>
+      <div class="skills__col">
+        <h4>Languages</h4>
+        <ul>
+          <li>English</li>
+          <li>French (A2)</li>
+        </ul>
+      </div>
+      <div class="skills__col">
+        <h4>Interests</h4>
+        <ul>
+          <li>Soccer</li>
+          <li>Boxing</li>
+          <li>Formula 1</li>
+          <li>Tennis</li>
+          <li>Golf</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────── CONTACT ──────────────── -->
+<section class="section section--dark section--contact" id="contact">
+  <div class="container">
+    <div class="contact">
+      <span class="section__num section__num--light">06</span>
+      <h2 class="contact__title">Let's connect.</h2>
+      <p class="contact__lede">Always open to conversations about finance, research, internships, and recruiting.</p>
+      <div class="contact__grid">
+        <a class="contact__card" href="mailto:kj.iwegbu@gmail.com">
+          <span class="contact__label">Email</span>
+          <span class="contact__value">kj.iwegbu@gmail.com</span>
+        </a>
+        <a class="contact__card" href="tel:+14168969050">
+          <span class="contact__label">Phone</span>
+          <span class="contact__value">(416) 896-9050</span>
+        </a>
+        <a class="contact__card" href="https://linkedin.com/in/kobyiwegbu" target="_blank" rel="noopener">
+          <span class="contact__label">LinkedIn</span>
+          <span class="contact__value">/in/kobyiwegbu</span>
+        </a>
+        <div class="contact__card contact__card--static">
+          <span class="contact__label">Based in</span>
+          <span class="contact__value">Toronto, ON</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container container--wide footer__row">
+    <span>© <span id="year"></span> Koby Iwegbu</span>
+    <span class="footer__tag">Schulich BBA · Finance Concentration</span>
+  </div>
+</footer>
+
+<script src="slides.js?v=26"></script>
+<script src="app.js?v=26"></script>
+</body>
+</html>
+
+</body></html>
